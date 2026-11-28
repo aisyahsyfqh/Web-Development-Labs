@@ -1,0 +1,129 @@
+
+/* GENERAL PAGE STYLE */
+body {
+font-family: 'Segoe UI', Arial, sans-serif; /* Modern & clean font */
+background-color: #fff5f7; 
+text-align: center;
+padding: 30px;
+color: #4a2c2a; 
+}
+
+
+/* HEADER STYLE */
+header {
+margin-bottom: 25px;
+}
+
+
+header h1 {
+color: #7a2e2e; 
+}
+
+
+header p {
+color: #a15c5c;
+}
+/* QUIZ CONTAINER */
+#quiz-container {
+background-color: #ffffff; 
+padding: 25px;
+width: 420px;
+margin: auto;
+border-radius: 12px; 
+box-shadow: 0 8px 20px rgba(0,0,0,0.08); 
+}
+
+
+/* TIMER*/
+#timer {
+font-weight: bold;
+color: #c44569; 
+margin-bottom: 15px;
+}
+
+
+/* QUESTION */
+#question {
+margin-bottom: 15px;
+}
+
+
+/* BUTTON STYLE */
+button {
+padding: 12px;
+margin: 6px 0;
+width: 100%;
+border: none;
+border-radius: 6px;
+background-color: #f3c6cc; 
+color: #4a2c2a;
+font-size: 15px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+
+button:hover {
+background-color: #e3aeb6; 
+}
+
+
+/* FEEDBACK TEXT */
+#feedback {
+font-weight: bold;
+margin-top: 10px;
+}
+
+
+/* FOOTER */
+footer {
+margin-top: 20px;
+color: #7a2e2e;
+}
+```css
+
+/* Apply basic styling to the whole page */
+body {
+font-family: Arial, sans-serif; 
+background-color: #f4f4f4; 
+text-align: center; 
+padding: 20px; 
+}
+
+
+/* Header spacing */
+header {
+margin-bottom: 20px;
+}
+
+
+/* Quiz container box */
+#quiz-container {
+background-color: white; 
+padding: 20px;
+width: 400px;
+margin: auto;
+border-radius: 8px;
+}
+
+
+/* Timer text */
+#timer {
+font-weight: bold;
+color: red;
+}
+
+
+/* Button styling */
+button {
+padding: 10px;
+margin: 5px 0;
+width: 100%;
+cursor: pointer;
+}
+
+
+/* Feedback text */
+#feedback {
+font-weight: bold;
+}

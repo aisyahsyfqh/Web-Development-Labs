@@ -1,0 +1,230 @@
+<!--
+Name: Nor Aisyah Syafiqah binti Mohd Zahib
+Matric No: S74405
+Date: 12/11/2025
+Lab Module: 6
+Description: exercise lab 6
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic JavaScript Examples</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    button {
+      padding: 8px 15px;
+      margin: 5px 0;
+      cursor: pointer;
+    }
+    table {
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 6px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. document.write -->
+  <h2>My First JavaScript</h2>
+  <script>
+    document.write("My First JS!");
+  </script>
+
+  <hr>
+
+  <!-- 2. Change HTML content -->
+  <h2>What Can JavaScript Do?</h2>
+  <p id="demo">JavaScript can change HTML content.</p>
+  <button onclick="changeText()">Click Me</button>
+
+  <hr>
+
+  <!-- 3. Date and Time -->
+  <h2>Date and Time</h2>
+  <button onclick="showDate()">Click me to display Date and Time</button>
+  <p id="date"></p>
+
+  <hr>
+
+  <!-- 4. Change style -->
+  <h2>Change Style</h2>
+  <p id="styleDemo">This text will change style</p>
+  <button onclick="changeStyle()">Change Style</button>
+
+  <hr>
+
+  <!-- 5. Change image -->
+  <h2>JavaScript Can Change HTML Attributes</h2>
+  <button onclick="lightOn()">Turn on the light</button>
+  <img id="myImage" src="pic_bulboff.gif" style="width:100px">
+  <button onclick="lightOff()">Turn off the light</button>
+
+  <hr>
+
+  <!-- 6. Alert function -->
+  <h2>Alert Example</h2>
+  <button onclick="msg()">Click Me</button>
+
+  <hr>
+
+  <!-- 7. Disable right click -->
+  <h2>Right-Click Disabled</h2>
+  <p>Try right-clicking anywhere on this page.</p>
+
+  <hr>
+
+  <!-- 8. Multiplication Table -->
+  <h2>Multiplication Table Generator</h2>
+  <label>Rows:</label>
+  <input type="number" id="rows" min="1">
+  <br>
+  <label>Columns:</label>
+  <input type="number" id="columns" min="1">
+  <br>
+  <button onclick="generateTable()">Generate Table</button>
+  <div id="tableContainer"></div>
+
+  <hr>
+
+  <!-- 9. Form validation -->
+  <h2>Form Validation</h2>
+  <form onsubmit="return validateForm()">
+    <label>First Name:</label>
+    <input type="text" id="fname">
+    <br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <hr>
+
+  <!-- 10. Numeric input validation -->
+  <h2>Numeric Input Validation</h2>
+  <form onsubmit="return validateNumericInput()">
+    <label>Enter Your Age:</label>
+    <input type="text" id="age">
+    <br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <hr>
+
+  <!-- 11. Guess the number game -->
+  <h2>Guess the Number Game</h2>
+  <p>Guess a number between 1 and 10</p>
+  <button onclick="playGame()">Start Game</button>
+
+  <script>
+    function changeText() {
+      document.getElementById("demo").innerHTML = "Hello JavaScript!";
+    }
+
+    function showDate() {
+      document.getElementById("date").innerText = new Date();
+    }
+
+    function changeStyle() {
+      const el = document.getElementById("styleDemo");
+      el.style.color = "red";
+      el.style.backgroundColor = "yellow";
+    }
+
+    function lightOn() {
+      document.getElementById("myImage").src = "pic_bulbon.gif";
+    }
+
+    function lightOff() {
+      document.getElementById("myImage").src = "pic_bulboff.gif";
+    }
+
+    function msg() {
+      alert("Hello UMT student");
+    }
+
+    document.addEventListener("contextmenu", function (event) {
+      event.preventDefault();
+      alert("Right-click is disabled on this page.");
+    });
+
+    function generateTable() {
+      const rows = parseInt(document.getElementById("rows").value);
+      const columns = parseInt(document.getElementById("columns").value);
+
+      if (isNaN(rows) || isNaN(columns) || rows < 1 || columns < 1) {
+        alert("Please enter valid numbers");
+        return;
+      }
+
+      let html = "<table>";
+      for (let i = 1; i <= rows; i++) {
+        html += "<tr>";
+        for (let j = 1; j <= columns; j++) {
+          html += `<td>${i * j}</td>`;
+        }
+        html += "</tr>";
+      }
+      html += "</table>";
+
+      document.getElementById("tableContainer").innerHTML = html;
+    }
+
+    function validateForm() {
+      const fname = document.getElementById("fname").value;
+      if (fname === "") {
+        alert("First Name must be filled out");
+        return false;
+      }
+      alert("Form submitted successfully");
+      return true;
+    }
+
+    function validateNumericInput() {
+      const age = document.getElementById("age").value;
+
+      if (age === "") {
+        alert("Age cannot be empty");
+        return false;
+      }
+
+      if (isNaN(age)) {
+        alert("Please enter a numeric value");
+        return false;
+      }
+
+      if (age < 1 || age > 120) {
+        alert("Please enter a number between 1 and 120");
+        return false;
+      }
+
+      alert("Form submitted successfully");
+      return true;
+    }
+
+    function playGame() {
+      const randomNumber = Math.floor(Math.random() * 10) + 1;
+      const userGuess = parseInt(prompt("Guess a number between 1 and 10"));
+
+      if (isNaN(userGuess) || userGuess < 1 || userGuess > 10) {
+        alert("Invalid input");
+        return;
+      }
+
+      if (userGuess === randomNumber) {
+        alert("Good job! You guessed correctly");
+      } else {
+        alert("Wrong! The correct number was " + randomNumber);
+      }
+    }
+  </script>
+
+</body>
+</html>
