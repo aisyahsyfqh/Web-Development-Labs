@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 4 Responsive Webpage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Letter to My Younger Self</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#form">Form</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>This video invites us to reflect on our life journey, who we were in the past, who we are today,
+        and who we hope to become. It highlights how our experiences, interests, and choices shape our identity.
+        After watching. Be kind to who you were, proud of who you are, and hopeful for who you’re becoming.</p>
+		<p>please fill in the form with the options that best represent you.</p>
+    </section>
+
+    <section id="video">
+        <h2>Video</h2>
+        <figure>
+            <video width="100%" controls>
+                <source src="Ambar.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+            <figcaption>A gentle reminder to pause, reflect, and understand yourself</figcaption>
+        </figure>
+    </section>
+
+    <section id="form">
+        <h2>Registration Form</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input id="name" type="text" name="name" required>
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" name="email" required>
+
+            <label>Gender:</label>
+            <div>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </div>
+
+		<label>Favourite Hobbies:</label>
+		<div>
+			<input type="checkbox" id="reading" name="hobby" value="Reading">
+			<label for="reading">Reading</label>
+
+			<input type="checkbox" id="coding" name="hobby" value="Coding">
+			<label for="coding">Coding</label>
+
+			<input type="checkbox" id="sports" name="hobby" value="Sports">
+			<label for="sports">Sports</label>
+		</div>
+
+		<button type="submit">Submit</button>
+		</form>
+		</section>
+
+		<footer id="contact">
+			<p>Contact me at S74405@ocean.umt.edu.my</p>
+		</footer>

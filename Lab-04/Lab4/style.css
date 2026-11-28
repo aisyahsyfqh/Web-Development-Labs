@@ -1,0 +1,147 @@
+body {
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #ffeef3, #fce9ef);
+    color: #4a3b36;
+    line-height: 1.6;
+}
+
+header {
+    background: #f7c6d9;
+    color: #5a4b4b;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 3px solid #eab6c9;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    font-size: 32px;
+    text-shadow: 1px 1px #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    padding: 12px 0;
+    display: flex;
+    justify-content: center;
+    background: #f9e4eb;
+    border-radius: 12px;
+    margin: 15px auto 0 auto;
+    width: 80%;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    color: #5a4b4b;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: #f7c6d9;
+    color: #3b2f2f;
+    text-decoration: none;
+}
+
+section {
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 85%;
+    transition: 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    text-decoration: none;
+    border-left: 6px solid #f7c6d9;
+    padding-left: 10px;
+    color: #5a3e3e;
+    margin-bottom: 15px;
+}
+
+video {
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px; /* bigger spacing */
+    margin-top: 15px;
+}
+
+form label {
+    font-weight: bold;
+    color: #6d5353;
+    margin-bottom: -5px;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #d4b2b2;
+    background: #fff7fa;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #f7c6d9;
+    box-shadow: 0 0 6px #f7c6d9;
+}
+
+#form div {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+#form div label {
+    margin: 0;
+    font-weight: normal;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    section {
+        width: 92%;
+    }
+}
+
+#contact {
+    margin-top: 30px;
+    background: #f7c6d9;
+    padding: 20px 10px;
+    text-align: center;
+    border-top: 3px solid #eab6c9;
+    border-radius: 12px 12px 0 0;
+}
+
+#contact p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #5a3e3e;
+}
