@@ -1,0 +1,185 @@
+<!--
+Name: Nor Aisyah Syafiqah binti Mohd Zahib
+Matric No: S74405
+Date: 12/11/2025
+Lab Module: 3
+Description: to combine key concept
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 3 - Contact Form and Inline Calculator</title>
+	
+    <style>
+        /* ====== General Page Style ====== */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #eaf6fb; /* ice blue background */
+            color: #1a1a1a;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ====== Header ====== */
+        #header {
+            background-color: #cce5f7; /* light ice blue */
+            text-align: center;
+            padding: 30px;
+            border-bottom: 5px solid #ffd54f; /* soft yellow underline */
+        }
+
+        #header h1 {
+            color: #005f99; /* deep blue for title */
+            margin-bottom: 10px;
+        }
+
+        #header span {
+            color: #333;
+            font-style: italic;
+            font-size: 1.1em;
+        }
+
+        /* ====== Content Section ====== */
+        #content {
+            background-color: #ffffff;
+            margin: 30px auto;
+            padding: 30px;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #004c70;
+            border-left: 8px solid #ffd54f; /* yellow accent */
+            padding-left: 10px;
+        }
+
+        label {
+            display: inline-block;
+            width: 200px;
+            color: #00334d;
+        }
+
+        input[type="email"],
+        input[type="date"],
+        input[type="number"],
+        input[type="range"] {
+            padding: 6px;
+            border: 1px solid #aacbe3;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #ffd54f; /* yellow button */
+            color: #00334d;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ffeb99; /* lighter yellow on hover */
+        }
+
+        #calculator {
+            background-color: #f0f9ff; /* very light blue */
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        output {
+            background-color: #fff8e1; /* light yellow */
+            padding: 5px 10px;
+            border-radius: 4px;
+            border: 1px solid #ffd54f;
+        }
+
+        /* ====== Footer ====== */
+        #footer {
+            background-color: #cce5f7;
+            text-align: center;
+            padding: 20px;
+            border-top: 5px solid #ffd54f;
+        }
+
+        #footer a {
+            color: #005f99;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        #footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========== HEADER SECTION ========== -->
+    <div id="header">
+        <h1>My Contact Page</h1>
+        <span>Your feedback helps us improve!</span>
+        <hr>
+    </div>
+
+    <!-- ========== CONTENT SECTION ========== -->
+    <div id="content">
+
+        <!-- Contact Form -->
+        <h2>Contact Form</h2>
+        <form action="">
+
+            <!-- Email -->
+            <label>Email:</label>
+            <input type="email" name="useremail" placeholder="Enter your email" required>
+			<br><br>
+
+            <!-- Date -->
+            <label>Preferred Contact Date:</label>
+            <input type="date" name="date"><br><br>
+
+            <!-- Range -->
+            <label>Satisfaction Level: <span id="levelValue">5</span>/10</label>
+            <input type="range" id="level" min="0" max="10" value="5"
+            oninput="document.getElementById('levelValue').textContent=this.value"><br><br>
+
+            <!-- Submit -->
+            <input type="submit" value="Submit">
+        </form>
+
+        <hr>
+
+        <!-- Inline Calculator -->
+        <div id="calculator">
+            <h2>Inline Calculator</h2>
+            <form oninput="sum.value=parseInt(num1.value)+parseInt(num2.value)">
+                <label>Number 1:</label>
+                <input id="num1" type="number" value="0"><br><br>
+
+                <label>Number 2:</label>
+                <input id="num2" type="number" value="0"><br><br>
+
+                <strong>Sum:</strong>
+                <output name="sum" for="num1 num2">0</output>
+            </form>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <div id="footer">
+        <p>Contact us at: <a href="S74405@ocean.umt.edu.my">S74405@ocean.umt.edu.my</a></p>
+        <p>&copy; 2025 Nor Aisyah Syafiqah. All rights reserved.</p>
+    </div>
+
+</body>
+</html>

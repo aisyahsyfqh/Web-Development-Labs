@@ -1,0 +1,103 @@
+<!--
+Name: Nor Aisyah Syafiqah binti Mohd Zahib
+Matric No: S74405
+Date: 12/11/2025
+Lab Module: 3
+Description: to combine key concept
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Webpage</title>
+</head>
+<body>
+
+    <!-- ========== BLOCK & INLINE ELEMENTS ========== -->
+    <h1>Block Element</h1>
+    <div>This is a block element</div>
+    <p>This is a paragraph (block element)</p>
+    <ul>
+        <li>List item 1</li>
+        <li>List item 2</li>
+    </ul>
+
+    <h2>Inline Element</h2>
+    <span>This is an inline element</span><br>
+    <a href="#">This is a link (inline element)</a><br>
+    <strong>This is bold text (inline element)</strong>
+
+    <hr>
+
+    <!-- ========== PAGE STRUCTURE USING DIVS ========== -->
+    <div id="header">Header Section</div>
+    <div id="nav">Navigation Bar</div>
+    <div id="content">Main Content Area</div>
+    <div id="sidebar">Sidebar Content</div>
+    <div id="footer">Footer Section</div>
+
+    <!-- ========== HTML ENTITIES ========== -->
+    <p>This is a sign '&lt;'</p>
+	
+	<h1>Contoh Penggunaan Entiti HTML</h1>
+	<p>Tag HTML terdiri daripada simbol &lt; dan &gt;</p>
+	<hr>
+	<p>Website ini adalah hak milik NAMAANDA &copy;</p>
+
+    <!-- ========== CORRECT EXAMPLES ========== -->
+    <b><i>This text is bold and tilted.</i></b>
+
+    <p>Saya suka HTML5</p>
+    <p>- Nama anda</p>
+
+    <hr>
+
+    <!-- ========== FORM ELEMENTS ========== -->
+    <h2>Form Input Types</h2>
+    <form action="">
+        Pilih warna kegemaran anda: <input type="color" name="warnapilihan"><br>
+        Carian: <input type="search" name="carian"><br>
+        Tarikh: <input type="date" name="tarikh"><br>
+        Masa: <input type="time" name="masa"><br>
+        Bulan dan Tahun: <input type="month" name="bulandantahun"><br>
+        Laman Web: <input type="url" name="lamanweb"><br>
+        Minggu: <input type="week" name="minggu"><br>
+        Email: <input type="email" name="useremail"><br>
+        <input type="submit" value="Hantar">
+    </form>
+
+    <hr>
+
+    <!-- ========== STUDENT FORM ========== -->
+	<h2>Borang Pelajar</h2>
+	<form action="">
+		Nama Pelajar:
+		<input type="text" name="namaPelajar"
+		placeholder="Masukkan nama pelajar di sini."
+		autofocus autocomplete>
+		<br>
+		Nama Bapa:
+		<input type="text" name="namaBapa"
+		placeholder="Masukkan nama bapa pelajar di sini."
+		required>
+		<br>
+		<input type="submit" value="Simpan">
+	</form>
+
+    <hr>
+
+    <!-- ========== INLINE CALCULATOR FORM ========== -->
+    <h2>Inline Calculator</h2>
+    <form oninput="z.value=parseInt(x.value)+
+	parseInt(y.value)">
+        <input id="x" type="range" min="0" max="10" step="1"
+		value="0"> 0<br>
+        <input id="y" type="number" value="10">
+		<br>=
+        <output name ="z" for = "x y" ></output>
+        <output name="z" for="x y"></output>
+    </form>
+
+</body>
+</html>
